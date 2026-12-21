@@ -77,6 +77,7 @@ export const Footer = () => {
 
       <div className="mx-auto mt-12 max-w-6xl border-t border-border/50 pt-8 text-center text-sm text-foreground/50">
         &copy; {currentYear} {business.name}. Todos los derechos reservados.
+        <p className="mt-2">Hecho por <a href="https://aitrume.com/" target="_blank" rel="noopener" className="font-semibold text-primary hover:underline">Aitrume</a></p>
       </div>
     </footer>
   );
