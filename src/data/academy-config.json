@@ -1,0 +1,195 @@
+{
+  "business": {
+    "name": "Instituto de Idiomas Lingua",
+    "whatsapp_number": "59157852252",
+    "whatsapp_message": "¡Hola! Quiero agendar una clase de prueba.",
+    "location": "Calle Jordán, Centro, Cochabamba",
+    "phone": "+591 57852252",
+    "schedule": "Lunes a Sábado: 08:00 - 20:00",
+    "map_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.5101683415844!2d-66.1519!3d-17.3935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIzJzM2LjYiUyA2NsKwMDknMDYuOCJX!5e0!3m2!1ses!2sbo!4v1714392000000!5m2!1ses!2sbo",
+    "socials": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com",
+      "tiktok": "https://tiktok.com"
+    }
+  },
+  "seo": {
+    "title": "Lingua | Instituto de idiomas",
+    "description": "Cursos de inglés, portugués y francés en Cochabamba. Agenda tu prueba de nivel.",
+    "og_image": "https://images.pexels.com/photos/8197534/pexels-photo-8197534.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "favicon_emoji": "🗣️"
+  },
+  "theme": {
+    "mode": "light",
+    "variables": {
+      "--background": "#ffffff",
+      "--foreground": "#0f172a",
+      "--primary": "#7c3aed",
+      "--primary-foreground": "#ffffff",
+      "--card": "#f8fafc",
+      "--card-foreground": "#0f172a",
+      "--border": "#e2e8f0"
+    }
+  },
+  "hero": {
+    "title": "Habla un nuevo idioma",
+    "subtitle": "Cursos en grupos reducidos, con práctica de conversación desde el inicio.",
+    "button_text": "Agendar prueba",
+    "bg_image": "https://images.pexels.com/photos/8197534/pexels-photo-8197534.jpeg?auto=compress&cs=tinysrgb&w=2000"
+  },
+  "benefits": [
+    {
+      "icon": "Award",
+      "title": "Docentes preparados",
+      "description": "Clases dinámicas y enfocadas en conversar."
+    },
+    {
+      "icon": "Sparkles",
+      "title": "Grupos reducidos",
+      "description": "Participas más en cada clase."
+    },
+    {
+      "icon": "Clock",
+      "title": "Varios turnos",
+      "description": "Mañana, tarde y noche."
+    }
+  ],
+  "gallery": [
+    "https://images.pexels.com/photos/5311458/pexels-photo-5311458.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/9159042/pexels-photo-9159042.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/6503155/pexels-photo-6503155.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/5676740/pexels-photo-5676740.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/14814047/pexels-photo-14814047.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/37795357/pexels-photo-37795357.jpeg?auto=compress&cs=tinysrgb&w=800"
+  ],
+  "staff": [
+    {
+      "name": "Lic. Andrea P.",
+      "role": "Docente de inglés",
+      "image": "https://images.pexels.com/photos/6503155/pexels-photo-6503155.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Conversación y preparación de exámenes."
+    },
+    {
+      "name": "Lic. Bruno L.",
+      "role": "Docente de portugués",
+      "image": "https://images.pexels.com/photos/9159042/pexels-photo-9159042.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Cursos para principiantes e intermedios."
+    }
+  ],
+  "services": [
+    {
+      "category": "Empieza aquí",
+      "items": [
+        {
+          "name": "Prueba de nivel",
+          "description": "Para ubicarte en el curso correcto.",
+          "price": "Gratis",
+          "duration": "30 min"
+        },
+        {
+          "name": "Clase de prueba",
+          "description": "Participa en una clase real.",
+          "price": "Gratis",
+          "duration": "60 min"
+        }
+      ]
+    },
+    {
+      "category": "Cursos",
+      "items": [
+        {
+          "name": "Inglés",
+          "description": "Tres clases por semana.",
+          "price": "350 Bs",
+          "duration": "1 mes"
+        },
+        {
+          "name": "Portugués",
+          "description": "Dos clases por semana.",
+          "price": "280 Bs",
+          "duration": "1 mes"
+        },
+        {
+          "name": "Francés",
+          "description": "Dos clases por semana.",
+          "price": "300 Bs",
+          "duration": "1 mes"
+        }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Fabiola R.",
+      "rating": 5,
+      "text": "Me animé a hablar desde la primera semana."
+    },
+    {
+      "name": "Marco E.",
+      "rating": 5,
+      "text": "La prueba de nivel me ubicó en el grupo correcto."
+    },
+    {
+      "name": "Lizeth C.",
+      "rating": 5,
+      "text": "Los grupos pequeños ayudan mucho."
+    }
+  ],
+  "texts": {
+    "nav": {
+      "home": "Inicio",
+      "team": "Docentes",
+      "gallery": "Instituto",
+      "reviews": "Reseñas",
+      "services": "Cursos",
+      "location": "Ubicación",
+      "cta": "Agendar prueba"
+    },
+    "benefits_title": "¿Por qué elegirnos?",
+    "staff": {
+      "title": "Nuestros docentes",
+      "subtitle": "Profesores que te ayudan a soltarte al hablar."
+    },
+    "gallery_title": "Nuestras clases",
+    "testimonials_title": "Lo que dicen nuestros alumnos",
+    "services": {
+      "title": "Cursos y precios",
+      "subtitle": "Empieza con una prueba de nivel sin costo.",
+      "button": "Agendar prueba"
+    },
+    "contact": {
+      "title": "¿Dónde encontrarnos?",
+      "subtitle": "Visítanos y conoce las aulas."
+    },
+    "footer_description": "Cursos de idiomas en grupos reducidos.",
+    "hero_note": "Agenda en línea y confirma por WhatsApp.",
+    "booking": {
+      "service_question": "¿Qué quieres agendar?",
+      "staff_question": "¿Con qué docente prefieres?",
+      "date_question": "¿Qué día prefieres?",
+      "time_question": "¿A qué hora vienes?"
+    }
+  },
+  "schedule_config": {
+    "show_staff": true,
+    "staff_label": "Docente",
+    "closed_days": [
+      0
+    ],
+    "time_slots": {
+      "mañana": [
+        "08:00",
+        "09:00",
+        "10:00",
+        "11:00"
+      ],
+      "tarde": [
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00"
+      ]
+    }
+  }
+}

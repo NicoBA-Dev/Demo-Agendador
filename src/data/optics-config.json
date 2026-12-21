@@ -1,0 +1,194 @@
+{
+  "business": {
+    "name": "Óptica Visión Clara",
+    "whatsapp_number": "59157852252",
+    "whatsapp_message": "¡Hola! Quiero agendar un examen visual.",
+    "location": "Calle 25 de Mayo, Centro, Cochabamba",
+    "phone": "+591 57852252",
+    "schedule": "Lunes a Sábado: 09:00 - 19:00",
+    "map_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.5101683415844!2d-66.1519!3d-17.3935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIzJzM2LjYiUyA2NsKwMDknMDYuOCJX!5e0!3m2!1ses!2sbo!4v1714392000000!5m2!1ses!2sbo",
+    "socials": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com",
+      "tiktok": "https://tiktok.com"
+    }
+  },
+  "seo": {
+    "title": "Óptica Visión Clara | Examen visual y lentes",
+    "description": "Examen de la vista, lentes y monturas en Cochabamba.",
+    "og_image": "https://images.pexels.com/photos/6749706/pexels-photo-6749706.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "favicon_emoji": "👓"
+  },
+  "theme": {
+    "mode": "light",
+    "variables": {
+      "--background": "#ffffff",
+      "--foreground": "#0f172a",
+      "--primary": "#2563eb",
+      "--primary-foreground": "#ffffff",
+      "--card": "#f8fafc",
+      "--card-foreground": "#0f172a",
+      "--border": "#e2e8f0"
+    }
+  },
+  "hero": {
+    "title": "Ve con claridad otra vez",
+    "subtitle": "Examen visual, lentes a tu medida y monturas para cada estilo.",
+    "button_text": "Agendar examen",
+    "bg_image": "https://images.pexels.com/photos/6749706/pexels-photo-6749706.jpeg?auto=compress&cs=tinysrgb&w=2000"
+  },
+  "benefits": [
+    {
+      "icon": "Award",
+      "title": "Optometristas",
+      "description": "Medimos tu vista con calma y te explicamos el resultado."
+    },
+    {
+      "icon": "ShieldCheck",
+      "title": "Lentes con garantía",
+      "description": "Verificamos la graduación antes de la entrega."
+    },
+    {
+      "icon": "Clock",
+      "title": "Con cita",
+      "description": "Te atendemos a tu hora, sin filas."
+    }
+  ],
+  "gallery": [
+    "https://images.pexels.com/photos/5996761/pexels-photo-5996761.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/5752267/pexels-photo-5752267.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/33857823/pexels-photo-33857823.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/29074212/pexels-photo-29074212.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/8342953/pexels-photo-8342953.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/8657297/pexels-photo-8657297.jpeg?auto=compress&cs=tinysrgb&w=800"
+  ],
+  "staff": [
+    {
+      "name": "Lic. Verónica A.",
+      "role": "Optometrista",
+      "image": "https://images.pexels.com/photos/32428850/pexels-photo-32428850.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Examen visual y adaptación de lentes."
+    },
+    {
+      "name": "Lic. Hugo C.",
+      "role": "Optometrista",
+      "image": "https://images.pexels.com/photos/5996761/pexels-photo-5996761.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Atención a niños y lentes de contacto."
+    }
+  ],
+  "services": [
+    {
+      "category": "Exámenes",
+      "items": [
+        {
+          "name": "Examen visual",
+          "description": "Medición de la graduación.",
+          "price": "50 Bs",
+          "duration": "30 min"
+        },
+        {
+          "name": "Adaptación de lentes de contacto",
+          "description": "Prueba y enseñanza de uso.",
+          "price": "100 Bs",
+          "duration": "45 min"
+        }
+      ]
+    },
+    {
+      "category": "Lentes",
+      "items": [
+        {
+          "name": "Asesoría de monturas",
+          "description": "Elige el modelo que mejor te queda.",
+          "price": "Gratis",
+          "duration": "20 min"
+        },
+        {
+          "name": "Ajuste y mantenimiento",
+          "description": "Limpieza y ajuste de tu montura.",
+          "price": "Gratis",
+          "duration": "15 min"
+        }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Rosa M.",
+      "rating": 5,
+      "text": "Me explicaron mi graduación con claridad y sin apuro."
+    },
+    {
+      "name": "Kevin P.",
+      "rating": 5,
+      "text": "Los lentes quedaron perfectos desde el primer día."
+    },
+    {
+      "name": "Elena T.",
+      "rating": 5,
+      "text": "Muy pacientes con mi hijo durante el examen."
+    }
+  ],
+  "texts": {
+    "nav": {
+      "home": "Inicio",
+      "team": "Optometristas",
+      "gallery": "Óptica",
+      "reviews": "Reseñas",
+      "services": "Servicios",
+      "location": "Ubicación",
+      "cta": "Agendar examen"
+    },
+    "benefits_title": "¿Por qué elegirnos?",
+    "staff": {
+      "title": "Nuestros optometristas",
+      "subtitle": "Profesionales dedicados a tu salud visual."
+    },
+    "gallery_title": "Nuestra óptica",
+    "testimonials_title": "Lo que dicen nuestros clientes",
+    "services": {
+      "title": "Nuestros servicios",
+      "subtitle": "Examen visual, lentes y monturas.",
+      "button": "Agendar examen"
+    },
+    "contact": {
+      "title": "¿Dónde encontrarnos?",
+      "subtitle": "Visítanos y prueba tus monturas."
+    },
+    "footer_description": "Examen visual, lentes y monturas.",
+    "hero_note": "Agenda en línea y confirma tu cita por WhatsApp.",
+    "booking": {
+      "service_question": "¿Qué necesitas?",
+      "staff_question": "¿Con quién quieres atenderte?",
+      "date_question": "¿Qué día prefieres?",
+      "time_question": "¿A qué hora te esperamos?"
+    }
+  },
+  "schedule_config": {
+    "show_staff": true,
+    "staff_label": "Optometrista",
+    "closed_days": [
+      0
+    ],
+    "time_slots": {
+      "mañana": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30"
+      ],
+      "tarde": [
+        "15:00",
+        "15:30",
+        "16:00",
+        "16:30",
+        "17:00",
+        "17:30",
+        "18:00",
+        "18:30"
+      ]
+    }
+  }
+}

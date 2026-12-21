@@ -1,0 +1,195 @@
+{
+  "business": {
+    "name": "Fuerza Norte Gym & CrossFit",
+    "whatsapp_number": "59157852252",
+    "whatsapp_message": "¡Hola! Quiero agendar una clase de prueba.",
+    "location": "Av. Melchor Pérez, Zona Norte, Cochabamba",
+    "phone": "+591 57852252",
+    "schedule": "Lunes a Sábado: 06:00 - 21:00",
+    "map_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.5101683415844!2d-66.1519!3d-17.3935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIzJzM2LjYiUyA2NsKwMDknMDYuOCJX!5e0!3m2!1ses!2sbo!4v1714392000000!5m2!1ses!2sbo",
+    "socials": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com",
+      "tiktok": "https://tiktok.com"
+    }
+  },
+  "seo": {
+    "title": "Fuerza Norte | Gym y CrossFit",
+    "description": "Musculación, CrossFit y entrenamiento guiado en Cochabamba. Agenda tu clase de prueba.",
+    "og_image": "https://images.pexels.com/photos/4853262/pexels-photo-4853262.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "favicon_emoji": "🏋️"
+  },
+  "theme": {
+    "mode": "dark",
+    "variables": {
+      "--background": "#0a0a0a",
+      "--foreground": "#f5f5f5",
+      "--primary": "#84cc16",
+      "--primary-foreground": "#0a0a0a",
+      "--card": "#171717",
+      "--card-foreground": "#f5f5f5",
+      "--border": "#262626"
+    }
+  },
+  "hero": {
+    "title": "Entrena con guía desde el primer día",
+    "subtitle": "Musculación y CrossFit con entrenadores que corrigen tu técnica.",
+    "button_text": "Agendar clase de prueba",
+    "bg_image": "https://images.pexels.com/photos/4853262/pexels-photo-4853262.jpeg?auto=compress&cs=tinysrgb&w=2000"
+  },
+  "benefits": [
+    {
+      "icon": "Award",
+      "title": "Entrenadores presentes",
+      "description": "Te enseñan la técnica y adaptan cada ejercicio a tu nivel."
+    },
+    {
+      "icon": "Activity",
+      "title": "Plan a tu medida",
+      "description": "Avanzas según tu objetivo y tu condición actual."
+    },
+    {
+      "icon": "Clock",
+      "title": "Horarios amplios",
+      "description": "Entrena temprano, al mediodía o al salir del trabajo."
+    }
+  ],
+  "gallery": [
+    "https://images.pexels.com/photos/7676548/pexels-photo-7676548.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/32695898/pexels-photo-32695898.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/16996376/pexels-photo-16996376.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/32610333/pexels-photo-32610333.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/4716814/pexels-photo-4716814.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/5750886/pexels-photo-5750886.jpeg?auto=compress&cs=tinysrgb&w=800"
+  ],
+  "staff": [
+    {
+      "name": "Diego A.",
+      "role": "Coach de CrossFit",
+      "image": "https://images.pexels.com/photos/23939733/pexels-photo-23939733.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Técnica de levantamiento y acondicionamiento."
+    },
+    {
+      "name": "Karen B.",
+      "role": "Entrenadora funcional",
+      "image": "https://images.pexels.com/photos/16996376/pexels-photo-16996376.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Fuerza, movilidad y programas para principiantes."
+    }
+  ],
+  "services": [
+    {
+      "category": "Clase de prueba",
+      "items": [
+        {
+          "name": "Prueba de CrossFit",
+          "description": "Conoce el box con un coach.",
+          "price": "Gratis",
+          "duration": "60 min"
+        },
+        {
+          "name": "Prueba de musculación",
+          "description": "Recorrido y evaluación inicial.",
+          "price": "Gratis",
+          "duration": "45 min"
+        }
+      ]
+    },
+    {
+      "category": "Planes",
+      "items": [
+        {
+          "name": "Plan musculación",
+          "description": "Acceso libre a la sala de pesas.",
+          "price": "200 Bs",
+          "duration": "1 mes"
+        },
+        {
+          "name": "Plan CrossFit",
+          "description": "Clases guiadas de lunes a sábado.",
+          "price": "300 Bs",
+          "duration": "1 mes"
+        },
+        {
+          "name": "Plan completo",
+          "description": "Musculación y CrossFit.",
+          "price": "380 Bs",
+          "duration": "1 mes"
+        }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Paola G.",
+      "rating": 5,
+      "text": "Empecé sin experiencia y me corrigieron la técnica con paciencia."
+    },
+    {
+      "name": "Iván R.",
+      "rating": 5,
+      "text": "El ambiente motiva y los horarios me quedan bien."
+    },
+    {
+      "name": "Sergio L.",
+      "rating": 5,
+      "text": "En pocos meses noté la diferencia en fuerza y resistencia."
+    }
+  ],
+  "texts": {
+    "nav": {
+      "home": "Inicio",
+      "team": "Coaches",
+      "gallery": "Instalaciones",
+      "reviews": "Reseñas",
+      "services": "Planes",
+      "location": "Ubicación",
+      "cta": "Probar una clase"
+    },
+    "benefits_title": "¿Por qué elegirnos?",
+    "staff": {
+      "title": "Nuestros coaches",
+      "subtitle": "Entrenadores que te acompañan en cada repetición."
+    },
+    "gallery_title": "Nuestro gimnasio",
+    "testimonials_title": "Lo que dicen nuestros miembros",
+    "services": {
+      "title": "Planes y clases",
+      "subtitle": "Empieza con una clase de prueba sin costo.",
+      "button": "Probar una clase"
+    },
+    "contact": {
+      "title": "¿Dónde encontrarnos?",
+      "subtitle": "Ven a conocer el gimnasio."
+    },
+    "footer_description": "Musculación, CrossFit y entrenamiento guiado.",
+    "hero_note": "Agenda en línea y confirma tu clase por WhatsApp.",
+    "booking": {
+      "service_question": "¿Qué quieres agendar?",
+      "staff_question": "¿Con qué coach quieres entrenar?",
+      "date_question": "¿Qué día prefieres?",
+      "time_question": "¿A qué hora vienes?"
+    }
+  },
+  "schedule_config": {
+    "show_staff": true,
+    "staff_label": "Coach",
+    "closed_days": [
+      0
+    ],
+    "time_slots": {
+      "mañana": [
+        "06:00",
+        "07:00",
+        "08:00",
+        "09:00",
+        "10:00"
+      ],
+      "tarde": [
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00"
+      ]
+    }
+  }
+}

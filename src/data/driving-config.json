@@ -1,0 +1,189 @@
+{
+  "business": {
+    "name": "Autoescuela Ruta Segura",
+    "whatsapp_number": "59157852252",
+    "whatsapp_message": "¡Hola! Quiero agendar una clase de manejo.",
+    "location": "Av. Blanco Galindo Km 2, Cochabamba",
+    "phone": "+591 57852252",
+    "schedule": "Lunes a Sábado: 08:00 - 19:00",
+    "map_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.5101683415844!2d-66.1519!3d-17.3935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIzJzM2LjYiUyA2NsKwMDknMDYuOCJX!5e0!3m2!1ses!2sbo!4v1714392000000!5m2!1ses!2sbo",
+    "socials": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com",
+      "tiktok": "https://tiktok.com"
+    }
+  },
+  "seo": {
+    "title": "Autoescuela Ruta Segura | Clases de manejo",
+    "description": "Clases prácticas de manejo y preparación para tu licencia en Cochabamba.",
+    "og_image": "https://images.pexels.com/photos/28336659/pexels-photo-28336659.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "favicon_emoji": "🚗"
+  },
+  "theme": {
+    "mode": "light",
+    "variables": {
+      "--background": "#ffffff",
+      "--foreground": "#0f172a",
+      "--primary": "#dc2626",
+      "--primary-foreground": "#ffffff",
+      "--card": "#f8fafc",
+      "--card-foreground": "#0f172a",
+      "--border": "#e2e8f0"
+    }
+  },
+  "hero": {
+    "title": "Aprende a manejar con confianza",
+    "subtitle": "Clases prácticas con instructor y preparación para tu licencia.",
+    "button_text": "Agendar clase",
+    "bg_image": "https://images.pexels.com/photos/28336659/pexels-photo-28336659.jpeg?auto=compress&cs=tinysrgb&w=2000"
+  },
+  "benefits": [
+    {
+      "icon": "ShieldCheck",
+      "title": "Práctica segura",
+      "description": "Avanzas de zonas tranquilas al tráfico real."
+    },
+    {
+      "icon": "Award",
+      "title": "Instructores pacientes",
+      "description": "Explican cada maniobra las veces que haga falta."
+    },
+    {
+      "icon": "Clock",
+      "title": "Horarios flexibles",
+      "description": "Elige la hora que se acomode a tu semana."
+    }
+  ],
+  "gallery": [
+    "https://images.pexels.com/photos/8478475/pexels-photo-8478475.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/7736042/pexels-photo-7736042.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/4344871/pexels-photo-4344871.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/2553410/pexels-photo-2553410.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/27962094/pexels-photo-27962094.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/10649706/pexels-photo-10649706.jpeg?auto=compress&cs=tinysrgb&w=800"
+  ],
+  "staff": [
+    {
+      "name": "Prof. Carla N.",
+      "role": "Instructora de manejo",
+      "image": "https://images.pexels.com/photos/7736042/pexels-photo-7736042.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Principiantes y personas con miedo a conducir."
+    },
+    {
+      "name": "Prof. Mario D.",
+      "role": "Instructor de manejo",
+      "image": "https://images.pexels.com/photos/8478475/pexels-photo-8478475.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Maniobras, estacionamiento y manejo en carretera."
+    }
+  ],
+  "services": [
+    {
+      "category": "Clases prácticas",
+      "items": [
+        {
+          "name": "Clase suelta",
+          "description": "Para reforzar una maniobra.",
+          "price": "80 Bs",
+          "duration": "60 min"
+        },
+        {
+          "name": "Clase de evaluación",
+          "description": "Revisamos tu nivel actual.",
+          "price": "60 Bs",
+          "duration": "45 min"
+        }
+      ]
+    },
+    {
+      "category": "Paquetes",
+      "items": [
+        {
+          "name": "Paquete básico",
+          "description": "10 clases prácticas.",
+          "price": "700 Bs",
+          "duration": "10 horas"
+        },
+        {
+          "name": "Paquete completo",
+          "description": "20 clases y preparación para el examen.",
+          "price": "1300 Bs",
+          "duration": "20 horas"
+        }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Daniela F.",
+      "rating": 5,
+      "text": "Tenía miedo de manejar y ahora voy tranquila."
+    },
+    {
+      "name": "Álvaro M.",
+      "rating": 5,
+      "text": "Las clases de estacionamiento me ayudaron muchísimo."
+    },
+    {
+      "name": "Nicole S.",
+      "rating": 5,
+      "text": "Pude elegir horarios después del trabajo."
+    }
+  ],
+  "texts": {
+    "nav": {
+      "home": "Inicio",
+      "team": "Instructores",
+      "gallery": "Práctica",
+      "reviews": "Reseñas",
+      "services": "Clases",
+      "location": "Ubicación",
+      "cta": "Agendar clase"
+    },
+    "benefits_title": "¿Por qué elegirnos?",
+    "staff": {
+      "title": "Nuestros instructores",
+      "subtitle": "Te enseñan paso a paso y sin apuro."
+    },
+    "gallery_title": "En la ruta",
+    "testimonials_title": "Lo que dicen nuestros alumnos",
+    "services": {
+      "title": "Clases y paquetes",
+      "subtitle": "Desde tu primera clase hasta el examen.",
+      "button": "Agendar clase"
+    },
+    "contact": {
+      "title": "¿Dónde encontrarnos?",
+      "subtitle": "Visítanos para inscribirte."
+    },
+    "footer_description": "Clases de manejo y preparación para la licencia.",
+    "hero_note": "Agenda en línea y confirma tu clase por WhatsApp.",
+    "booking": {
+      "service_question": "¿Qué clase necesitas?",
+      "staff_question": "¿Con qué instructor quieres practicar?",
+      "date_question": "¿Qué día prefieres?",
+      "time_question": "¿A qué hora practicamos?"
+    }
+  },
+  "schedule_config": {
+    "show_staff": true,
+    "staff_label": "Instructor",
+    "closed_days": [
+      0
+    ],
+    "time_slots": {
+      "mañana": [
+        "08:00",
+        "09:00",
+        "10:00",
+        "11:00"
+      ],
+      "tarde": [
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00"
+      ]
+    }
+  }
+}

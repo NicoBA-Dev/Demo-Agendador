@@ -1,0 +1,187 @@
+{
+  "business": {
+    "name": "Laboratorio Clínico BioAnálisis",
+    "whatsapp_number": "59157852252",
+    "whatsapp_message": "¡Hola! Quiero agendar un análisis.",
+    "location": "Av. Aniceto Arce, Zona Hospitalaria, Cochabamba",
+    "phone": "+591 57852252",
+    "schedule": "Lunes a Sábado: 07:00 - 17:00",
+    "map_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.5101683415844!2d-66.1519!3d-17.3935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIzJzM2LjYiUyA2NsKwMDknMDYuOCJX!5e0!3m2!1ses!2sbo!4v1714392000000!5m2!1ses!2sbo",
+    "socials": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com",
+      "tiktok": "https://tiktok.com"
+    }
+  },
+  "seo": {
+    "title": "BioAnálisis | Laboratorio clínico",
+    "description": "Análisis clínicos con turno reservado en Cochabamba.",
+    "og_image": "https://images.pexels.com/photos/6285344/pexels-photo-6285344.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "favicon_emoji": "🔬"
+  },
+  "theme": {
+    "mode": "light",
+    "variables": {
+      "--background": "#ffffff",
+      "--foreground": "#0f172a",
+      "--primary": "#0891b2",
+      "--primary-foreground": "#ffffff",
+      "--card": "#f8fafc",
+      "--card-foreground": "#0f172a",
+      "--border": "#e2e8f0"
+    }
+  },
+  "hero": {
+    "title": "Tus análisis sin largas filas",
+    "subtitle": "Reserva tu turno para la toma de muestra.",
+    "button_text": "Agendar análisis",
+    "bg_image": "https://images.pexels.com/photos/6285344/pexels-photo-6285344.jpeg?auto=compress&cs=tinysrgb&w=2000"
+  },
+  "benefits": [
+    {
+      "icon": "ShieldCheck",
+      "title": "Muestras identificadas",
+      "description": "Cada muestra se rotula y registra al momento."
+    },
+    {
+      "icon": "Clock",
+      "title": "Turno reservado",
+      "description": "Llegas a tu hora, ideal si vienes en ayunas."
+    },
+    {
+      "icon": "HeartPulse",
+      "title": "Trato cuidadoso",
+      "description": "Personal capacitado para una toma tranquila."
+    }
+  ],
+  "gallery": [
+    "https://images.pexels.com/photos/8851786/pexels-photo-8851786.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/6285355/pexels-photo-6285355.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/9628830/pexels-photo-9628830.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/3735786/pexels-photo-3735786.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/8442029/pexels-photo-8442029.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/8533045/pexels-photo-8533045.jpeg?auto=compress&cs=tinysrgb&w=800"
+  ],
+  "staff": [],
+  "services": [
+    {
+      "category": "Análisis de sangre",
+      "items": [
+        {
+          "name": "Hemograma completo",
+          "description": "No requiere preparación especial.",
+          "price": "50 Bs",
+          "duration": "15 min"
+        },
+        {
+          "name": "Glucosa",
+          "description": "Requiere ayuno de 8 horas.",
+          "price": "25 Bs",
+          "duration": "10 min"
+        },
+        {
+          "name": "Perfil lipídico",
+          "description": "Requiere ayuno de 12 horas.",
+          "price": "90 Bs",
+          "duration": "15 min"
+        }
+      ]
+    },
+    {
+      "category": "Otros análisis",
+      "items": [
+        {
+          "name": "Examen de orina",
+          "description": "Trae la primera muestra de la mañana.",
+          "price": "30 Bs",
+          "duration": "10 min"
+        },
+        {
+          "name": "Prueba de embarazo",
+          "description": "En sangre.",
+          "price": "50 Bs",
+          "duration": "10 min"
+        }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Marta S.",
+      "rating": 5,
+      "text": "Reservé temprano y salí en pocos minutos."
+    },
+    {
+      "name": "Julio C.",
+      "rating": 5,
+      "text": "Me indicaron claramente cómo prepararme."
+    },
+    {
+      "name": "Ana V.",
+      "rating": 5,
+      "text": "La toma fue rápida y casi no la sentí."
+    }
+  ],
+  "texts": {
+    "nav": {
+      "home": "Inicio",
+      "team": "Equipo",
+      "gallery": "Laboratorio",
+      "reviews": "Reseñas",
+      "services": "Análisis",
+      "location": "Ubicación",
+      "cta": "Agendar análisis"
+    },
+    "benefits_title": "¿Por qué elegirnos?",
+    "staff": {
+      "title": "Nuestro equipo",
+      "subtitle": ""
+    },
+    "gallery_title": "Nuestro laboratorio",
+    "testimonials_title": "Lo que dicen nuestros pacientes",
+    "services": {
+      "title": "Análisis y precios",
+      "subtitle": "Revisa la preparación antes de venir.",
+      "button": "Agendar análisis"
+    },
+    "contact": {
+      "title": "¿Dónde encontrarnos?",
+      "subtitle": "Visítanos en ayunas si tu análisis lo requiere."
+    },
+    "footer_description": "Análisis clínicos con turno reservado.",
+    "hero_note": "Agenda en línea y confirma tu turno por WhatsApp.",
+    "booking": {
+      "service_question": "¿Qué análisis necesitas?",
+      "staff_question": "",
+      "date_question": "¿Qué día prefieres?",
+      "time_question": "¿A qué hora vienes?"
+    }
+  },
+  "schedule_config": {
+    "show_staff": false,
+    "staff_label": "Bioquímico",
+    "closed_days": [
+      0
+    ],
+    "time_slots": {
+      "mañana": [
+        "07:00",
+        "07:30",
+        "08:00",
+        "08:30",
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00"
+      ],
+      "tarde": [
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30",
+        "16:00"
+      ]
+    }
+  }
+}

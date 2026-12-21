@@ -1,0 +1,185 @@
+{
+  "business": {
+    "name": "Complejo Deportivo La Cancha",
+    "whatsapp_number": "59157852252",
+    "whatsapp_message": "¡Hola! Quiero reservar una cancha.",
+    "location": "Av. Circunvalación, Zona Este, Cochabamba",
+    "phone": "+591 57852252",
+    "schedule": "Todos los días: 09:00 - 23:00",
+    "map_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.5101683415844!2d-66.1519!3d-17.3935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIzJzM2LjYiUyA2NsKwMDknMDYuOCJX!5e0!3m2!1ses!2sbo!4v1714392000000!5m2!1ses!2sbo",
+    "socials": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com",
+      "tiktok": "https://tiktok.com"
+    }
+  },
+  "seo": {
+    "title": "La Cancha | Reserva de canchas",
+    "description": "Reserva canchas de fútbol y básquet en Cochabamba.",
+    "og_image": "https://images.pexels.com/photos/33210166/pexels-photo-33210166.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "favicon_emoji": "⚽"
+  },
+  "theme": {
+    "mode": "dark",
+    "variables": {
+      "--background": "#0a0a0a",
+      "--foreground": "#f5f5f5",
+      "--primary": "#22c55e",
+      "--primary-foreground": "#0a0a0a",
+      "--card": "#171717",
+      "--card-foreground": "#f5f5f5",
+      "--border": "#262626"
+    }
+  },
+  "hero": {
+    "title": "Arma tu partido",
+    "subtitle": "Elige cancha, día y hora, y confirma por WhatsApp.",
+    "button_text": "Reservar cancha",
+    "bg_image": "https://images.pexels.com/photos/33210166/pexels-photo-33210166.jpeg?auto=compress&cs=tinysrgb&w=2000"
+  },
+  "benefits": [
+    {
+      "icon": "Sparkles",
+      "title": "Canchas iluminadas",
+      "description": "Juega también de noche."
+    },
+    {
+      "icon": "ShieldCheck",
+      "title": "Superficie cuidada",
+      "description": "Mantenimiento constante del césped y el piso."
+    },
+    {
+      "icon": "Clock",
+      "title": "Tu hora reservada",
+      "description": "Sin discusiones por el turno."
+    }
+  ],
+  "gallery": [
+    "https://images.pexels.com/photos/27915834/pexels-photo-27915834.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/29920213/pexels-photo-29920213.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/32205615/pexels-photo-32205615.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/39692384/pexels-photo-39692384.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/38675878/pexels-photo-38675878.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/5331954/pexels-photo-5331954.jpeg?auto=compress&cs=tinysrgb&w=800"
+  ],
+  "staff": [
+    {
+      "name": "Cancha 1",
+      "role": "Fútbol 5",
+      "image": "https://images.pexels.com/photos/33210166/pexels-photo-33210166.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Césped sintético e iluminación."
+    },
+    {
+      "name": "Cancha 2",
+      "role": "Fútbol 7",
+      "image": "https://images.pexels.com/photos/39222204/pexels-photo-39222204.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Césped sintético y graderías."
+    },
+    {
+      "name": "Cancha 3",
+      "role": "Básquet y futsal",
+      "image": "https://images.pexels.com/photos/5331954/pexels-photo-5331954.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Piso de concreto pulido."
+    }
+  ],
+  "services": [
+    {
+      "category": "Alquiler por hora",
+      "items": [
+        {
+          "name": "Fútbol 5",
+          "description": "Para dos equipos de 5.",
+          "price": "100 Bs",
+          "duration": "1 hora"
+        },
+        {
+          "name": "Fútbol 7",
+          "description": "Para dos equipos de 7.",
+          "price": "160 Bs",
+          "duration": "1 hora"
+        },
+        {
+          "name": "Básquet o futsal",
+          "description": "Cancha múltiple.",
+          "price": "80 Bs",
+          "duration": "1 hora"
+        }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Cristian O.",
+      "rating": 5,
+      "text": "Reservamos cada semana y la cancha siempre está lista."
+    },
+    {
+      "name": "Wilson A.",
+      "rating": 5,
+      "text": "La iluminación de noche es muy buena."
+    },
+    {
+      "name": "Pamela J.",
+      "rating": 5,
+      "text": "Fácil reservar y sin confusiones de horario."
+    }
+  ],
+  "texts": {
+    "nav": {
+      "home": "Inicio",
+      "team": "Canchas",
+      "gallery": "Galería",
+      "reviews": "Reseñas",
+      "services": "Precios",
+      "location": "Ubicación",
+      "cta": "Reservar cancha"
+    },
+    "benefits_title": "¿Por qué elegirnos?",
+    "staff": {
+      "title": "Nuestras canchas",
+      "subtitle": "Elige la que mejor va con tu partido."
+    },
+    "gallery_title": "El complejo",
+    "testimonials_title": "Lo que dicen los jugadores",
+    "services": {
+      "title": "Precios por hora",
+      "subtitle": "Elige la cancha según tu deporte.",
+      "button": "Reservar cancha"
+    },
+    "contact": {
+      "title": "¿Dónde encontrarnos?",
+      "subtitle": "Ven a jugar."
+    },
+    "footer_description": "Alquiler de canchas de fútbol y básquet.",
+    "hero_note": "Reserva en línea y confirma por WhatsApp.",
+    "booking": {
+      "service_question": "¿Qué vas a jugar?",
+      "staff_question": "¿Qué cancha prefieres?",
+      "date_question": "¿Qué día prefieres?",
+      "time_question": "¿A qué hora juegan?"
+    }
+  },
+  "schedule_config": {
+    "show_staff": true,
+    "staff_label": "Cancha",
+    "closed_days": [],
+    "time_slots": {
+      "mañana": [
+        "09:00",
+        "10:00",
+        "11:00"
+      ],
+      "tarde": [
+        "14:00",
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00",
+        "20:00",
+        "21:00",
+        "22:00"
+      ]
+    }
+  }
+}

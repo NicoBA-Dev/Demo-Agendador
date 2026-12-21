@@ -7,6 +7,12 @@ import tattoo from './tattoo-config.json';
 import vet from './vet-config.json';
 import psychology from './psychology-config.json';
 import workshop from './workshop-config.json';
+import gym from './gym-config.json';
+import optics from './optics-config.json';
+import lab from './lab-config.json';
+import driving from './driving-config.json';
+import academy from './academy-config.json';
+import courts from './courts-config.json';
 
 export const niches = {
   barberia: barber,
@@ -17,6 +23,12 @@ export const niches = {
   veterinaria: vet,
   psicologia: psychology,
   taller: workshop,
+  gimnasio: gym,
+  optica: optics,
+  laboratorio: lab,
+  autoescuela: driving,
+  idiomas: academy,
+  canchas: courts,
 };
 
 export const defaultNiche = 'barberia';
