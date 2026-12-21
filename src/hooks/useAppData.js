@@ -1,26 +1,10 @@
 import { useEffect, useState } from 'react';
-// IMPORTAMOS TUS 3 ARCHIVOS CON SUS NOMBRES EXACTOS
-import barberConfig from '@/data/barber-config.json';
-import spaConfig from '@/data/spa-config.json';
-import dentalConfig from '@/data/dental-config.json';
-import salonConfig from '@/data/salon-config.json';
-import tattooConfig from '@/data/tattoo-config.json';
+import { niches, defaultNiche } from '@/data/niches';
 
 export const useAppData = () => {
-  const [data, setData] = useState(() => {
-    // Leemos la URL
-    const params = new URLSearchParams(window.location.search);
-    const demoType = params.get('demo');
-
-    // Devolvemos el JSON correspondiente
-    if (demoType === 'spa') return spaConfig;
-    if (demoType === 'dentista') return dentalConfig;
-    if (demoType === 'barberia') return barberConfig;
-    if (demoType === 'salon') return salonConfig;
-    if (demoType === 'tatuajes') return tattooConfig;
-
-    // Si no hay parámetro, o si escriben mal, por defecto mostramos la barbería
-    return barberConfig;
+  const [data] = useState(() => {
+    const demoType = new URLSearchParams(window.location.search).get('demo');
+    return Object.hasOwn(niches, demoType) ? niches[demoType] : niches[defaultNiche];
   });
 
   useEffect(() => {

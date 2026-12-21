@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useAppData } from '@/hooks/useAppData';
 
 export const Navbar = () => {
-  const { business } = useAppData();
+  const { business, texts, staff } = useAppData();
   const location = useLocation();
   const navigate = useNavigate();
   const [isOpen, setIsOpen] = useState(false);
@@ -17,12 +17,12 @@ export const Navbar = () => {
   const bookingPath = `/agendar?demo=${currentDemo}`;
 
   const navLinks = [
-    { name: 'Inicio', path: '#inicio' },
-    { name: 'Equipo', path: '#equipo' },
-    { name: 'Galería', path: '#galeria' },
-    { name: 'Reseñas', path: '#resenas' },
-    { name: 'Servicios', path: '#servicios' },
-    { name: 'Ubicación', path: '#ubicacion' },
+    { name: texts.nav.home, path: '#inicio' },
+    ...(staff?.length ? [{ name: texts.nav.team, path: '#equipo' }] : []),
+    { name: texts.nav.gallery, path: '#galeria' },
+    { name: texts.nav.reviews, path: '#resenas' },
+    { name: texts.nav.services, path: '#servicios' },
+    { name: texts.nav.location, path: '#ubicacion' },
   ];
 
   // Cerrar menú al hacer clic fuera
@@ -92,7 +92,7 @@ export const Navbar = () => {
             className="flex h-9 items-center gap-2 rounded-full bg-primary px-5 text-[9px] font-black uppercase tracking-[0.2em] text-primary-foreground shadow-lg shadow-primary/20 transition-all hover:scale-105 active:scale-95"
           >
             <Calendar size={12} strokeWidth={3} />
-            Reservar Ahora
+            {texts.nav.cta}
           </Link>
         </div>
 
@@ -131,7 +131,7 @@ export const Navbar = () => {
                   className="flex w-full h-12 items-center justify-center gap-3 rounded-xl bg-primary text-[10px] font-black uppercase tracking-[0.3em] text-primary-foreground shadow-xl shadow-primary/10"
                 >
                   <Calendar size={16} strokeWidth={3} />
-                  Agendar Turno
+                  {texts.nav.cta}
                 </Link>
               </div>
             </div>

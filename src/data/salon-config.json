@@ -15,7 +15,7 @@
   },
   "seo": {
     "title": "Elegance Beauty Salon | Belleza y Lujo",
-    "description": "Reserva tu cita hoy y transforma tu belleza con nuestros servicios premium en Cochabamba.",
+    "description": "Reserva tu cita hoy y realza tu belleza con nuestros servicios premium en Cochabamba.",
     "og_image": "https://images.pexels.com/photos/3985304/pexels-photo-3985304.jpeg?auto=compress&cs=tinysrgb&w=1200",
     "favicon_emoji": "💅"
   },
@@ -33,7 +33,7 @@
   },
   "hero": {
     "title": "Belleza y Lujo a tu Medida",
-    "subtitle": "Reserva tu cita hoy y transforma tu imagen con nuestros servicios premium y profesionales.",
+    "subtitle": "Reserva tu cita hoy y renueva tu imagen con nuestras profesionales.",
     "button_text": "Agendar Ahora",
     "bg_image": "https://images.pexels.com/photos/3985304/pexels-photo-3985304.jpeg?auto=compress&cs=tinysrgb&w=2000"
   },
@@ -262,12 +262,57 @@
     {
       "name": "Camila S.",
       "rating": 5,
-      "text": "Las uñas que me hizo Sofía son una obra de arte. El ambiente es super cómodo y relajante. 100% recomendado."
+      "text": "Las uñas que me hizo Sofía son una obra de arte. El ambiente es súper cómodo y relajante. 100% recomendado."
     },
     {
       "name": "Mariana M.",
       "rating": 5,
-      "text": "Daniela es una experta en maquillaje. Me hizo la cara para mi matrimonio y salí como una reina. Gracias Elegance Beauty!"
+      "text": "Daniela es una experta en maquillaje. Me maquilló para mi matrimonio y salí como una reina. Gracias Elegance Beauty!"
     }
-  ]
+  ],
+  "texts": {
+    "nav": {
+      "home": "Inicio",
+      "team": "Equipo",
+      "gallery": "Galería",
+      "reviews": "Reseñas",
+      "services": "Servicios",
+      "location": "Ubicación",
+      "cta": "Reservar cita"
+    },
+    "benefits_title": "¿Por qué elegirnos?",
+    "staff": {
+      "title": "Nuestro equipo",
+      "subtitle": "Estilistas apasionadas por la belleza, listas para atenderte."
+    },
+    "gallery_title": "Nuestro trabajo",
+    "testimonials_title": "Lo que dicen nuestras clientas",
+    "services": {
+      "title": "Nuestros servicios",
+      "subtitle": "Cabello, uñas, maquillaje y cuidado facial.",
+      "button": "Reservar cita"
+    },
+    "contact": {
+      "title": "¿Dónde encontrarnos?",
+      "subtitle": "Visítanos en nuestro salón."
+    },
+    "footer_description": "Cabello, uñas, maquillaje y cuidado facial en un solo lugar.",
+    "hero_note": "Reserva en línea y confirma tu cita por WhatsApp.",
+    "booking": {
+      "service_question": "¿Qué servicio necesitas?",
+      "staff_question": "¿Con quién quieres atenderte?",
+      "date_question": "¿Qué día prefieres?",
+      "time_question": "¿A qué hora te esperamos?"
+    }
+  },
+  "schedule_config": {
+    "show_staff": true,
+    "staff_label": "Profesional",
+    "closed_days": [0],
+    "time_slots": {
+      "mañana": ["09:00", "09:30", "10:00", "10:30", "11:00", "11:30"],
+      "tarde": ["14:00", "14:30", "15:00", "15:30", "16:00", "16:30", "17:00"],
+      "noche": ["18:00", "18:30", "19:00"]
+    }
+  }
 }

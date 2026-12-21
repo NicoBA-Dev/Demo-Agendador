@@ -4,7 +4,7 @@ import { X, ZoomIn } from 'lucide-react';
 import { useAppData } from '@/hooks/useAppData';
 
 export const Gallery = () => {
-  const { gallery } = useAppData();
+  const { gallery, texts } = useAppData();
   const [selectedImage, setSelectedImage] = useState(null);
 
   if (!gallery || gallery.length === 0) return null;
@@ -43,7 +43,7 @@ export const Gallery = () => {
             viewport={{ once: true }}
             className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl"
           >
-            Nuestro Trabajo
+            {texts.gallery_title}
           </motion.h2>
           <div className="mt-4 mx-auto h-1 w-20 bg-primary rounded-full" />
         </div>

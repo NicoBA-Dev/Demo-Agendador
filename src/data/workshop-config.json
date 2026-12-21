@@ -1,0 +1,194 @@
+{
+  "business": {
+    "name": "Taller y Lavadero Motor Sur",
+    "whatsapp_number": "59169636225",
+    "whatsapp_message": "¡Hola! Quiero reservar un turno para mi vehículo.",
+    "location": "Av. Petrolera Km 3, Cochabamba",
+    "phone": "+591 4 4999999",
+    "schedule": "Lunes a Sábado: 08:00 - 18:00",
+    "map_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.5101683415844!2d-66.1519!3d-17.3935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIzJzM2LjYiUyA2NsKwMDknMDYuOCJX!5e0!3m2!1ses!2sbo!4v1714392000000!5m2!1ses!2sbo",
+    "socials": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com",
+      "tiktok": "https://tiktok.com"
+    }
+  },
+  "seo": {
+    "title": "Motor Sur | Taller y lavadero",
+    "description": "Mecánica, mantenimiento y lavado de vehículos en Cochabamba.",
+    "og_image": "https://images.pexels.com/photos/6870319/pexels-photo-6870319.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "favicon_emoji": "🔧"
+  },
+  "theme": {
+    "mode": "dark",
+    "variables": {
+      "--background": "#0a0a0a",
+      "--foreground": "#f5f5f5",
+      "--primary": "#f59e0b",
+      "--primary-foreground": "#0a0a0a",
+      "--card": "#171717",
+      "--card-foreground": "#f5f5f5",
+      "--border": "#262626"
+    }
+  },
+  "hero": {
+    "title": "Tu vehículo en buenas manos",
+    "subtitle": "Mantenimiento, mecánica y lavado con turno reservado.",
+    "button_text": "Reservar turno",
+    "bg_image": "https://images.pexels.com/photos/6870319/pexels-photo-6870319.jpeg?auto=compress&cs=tinysrgb&w=2000"
+  },
+  "benefits": [
+    {
+      "icon": "Award",
+      "title": "Mecánicos con experiencia",
+      "description": "Diagnosticamos antes de cambiar piezas."
+    },
+    {
+      "icon": "ShieldCheck",
+      "title": "Precio claro",
+      "description": "Te confirmamos el costo antes de empezar."
+    },
+    {
+      "icon": "Clock",
+      "title": "Turno reservado",
+      "description": "Dejas tu vehículo a la hora acordada, sin filas."
+    }
+  ],
+  "gallery": [
+    "https://images.pexels.com/photos/8478259/pexels-photo-8478259.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/4489758/pexels-photo-4489758.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/33814734/pexels-photo-33814734.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/29922284/pexels-photo-29922284.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/37809565/pexels-photo-37809565.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/17623850/pexels-photo-17623850.jpeg?auto=compress&cs=tinysrgb&w=800"
+  ],
+  "staff": [],
+  "services": [
+    {
+      "category": "Mecánica",
+      "items": [
+        {
+          "name": "Cambio de aceite y filtro",
+          "description": "Incluye revisión de niveles.",
+          "price": "Desde 180 Bs",
+          "duration": "45 min"
+        },
+        {
+          "name": "Revisión de frenos",
+          "description": "Pastillas, discos y líquido.",
+          "price": "Desde 100 Bs",
+          "duration": "60 min"
+        },
+        {
+          "name": "Diagnóstico computarizado",
+          "description": "Lectura de fallas del motor.",
+          "price": "120 Bs",
+          "duration": "40 min"
+        }
+      ]
+    },
+    {
+      "category": "Lavadero",
+      "items": [
+        {
+          "name": "Lavado exterior",
+          "description": "Espuma, enjuague y secado.",
+          "price": "40 Bs",
+          "duration": "30 min"
+        },
+        {
+          "name": "Lavado completo",
+          "description": "Exterior, interior y motor.",
+          "price": "90 Bs",
+          "duration": "90 min"
+        },
+        {
+          "name": "Pulido y encerado",
+          "description": "Recupera el brillo de la pintura.",
+          "price": "Desde 250 Bs",
+          "duration": "3 horas"
+        }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Ramiro T.",
+      "rating": 5,
+      "text": "Me explicaron la falla y el precio antes de tocar el auto."
+    },
+    {
+      "name": "Sandra V.",
+      "rating": 5,
+      "text": "Reservé el lavado completo y lo tuvieron listo a la hora."
+    },
+    {
+      "name": "Óscar M.",
+      "rating": 5,
+      "text": "Buen diagnóstico, resolvieron lo que en otro lado no encontraron."
+    }
+  ],
+  "texts": {
+    "nav": {
+      "home": "Inicio",
+      "team": "Equipo",
+      "gallery": "Trabajos",
+      "reviews": "Reseñas",
+      "services": "Servicios",
+      "location": "Ubicación",
+      "cta": "Reservar turno"
+    },
+    "benefits_title": "¿Por qué elegirnos?",
+    "staff": {
+      "title": "Nuestro equipo",
+      "subtitle": ""
+    },
+    "gallery_title": "Nuestro taller",
+    "testimonials_title": "Lo que dicen nuestros clientes",
+    "services": {
+      "title": "Servicios y precios",
+      "subtitle": "Mecánica y lavado en un mismo lugar.",
+      "button": "Reservar turno"
+    },
+    "contact": {
+      "title": "¿Dónde encontrarnos?",
+      "subtitle": "Visítanos con tu vehículo."
+    },
+    "footer_description": "Mecánica y lavado de vehículos.",
+    "hero_note": "Reserva en línea y confirma tu turno por WhatsApp.",
+    "booking": {
+      "service_question": "¿Qué necesita tu vehículo?",
+      "staff_question": "",
+      "date_question": "¿Qué día prefieres?",
+      "time_question": "¿A qué hora lo traes?"
+    }
+  },
+  "schedule_config": {
+    "show_staff": false,
+    "staff_label": "Mecánico",
+    "closed_days": [
+      0
+    ],
+    "time_slots": {
+      "mañana": [
+        "08:00",
+        "08:30",
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30"
+      ],
+      "tarde": [
+        "14:00",
+        "14:30",
+        "15:00",
+        "15:30",
+        "16:00",
+        "16:30",
+        "17:00"
+      ]
+    }
+  }
+}

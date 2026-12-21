@@ -5,7 +5,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { Calendar } from 'lucide-react';
 
 export const Hero = () => {
-  const { hero, business } = useAppData();
+  const { hero, business, texts } = useAppData();
 
   if (!hero || !business) return null;
 
@@ -62,7 +62,7 @@ export const Hero = () => {
           </Link>
 
           <p className="text-sm font-medium text-foreground/60">
-            Escríbenos por WhatsApp para agendar tu cita
+            {texts.hero_note}
           </p>
         </motion.div>
       </div>

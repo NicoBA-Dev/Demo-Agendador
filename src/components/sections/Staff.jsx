@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { useAppData } from '@/hooks/useAppData';
 
 export const Staff = () => {
-  const { staff } = useAppData();
+  const { staff, texts } = useAppData();
 
   if (!staff || staff.length === 0) return null;
 
@@ -16,7 +16,7 @@ export const Staff = () => {
             viewport={{ once: true }}
             className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl"
           >
-            Nuestro Equipo
+            {texts.staff.title}
           </motion.h2>
           <div className="mt-4 mx-auto h-1 w-20 bg-primary rounded-full" />
           <motion.p
@@ -26,7 +26,7 @@ export const Staff = () => {
             transition={{ delay: 0.1 }}
             className="mt-4 text-lg text-foreground/70"
           >
-            Profesionales apasionados por su arte, listos para atenderte.
+            {texts.staff.subtitle}
           </motion.p>
         </div>
 

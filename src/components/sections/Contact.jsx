@@ -3,7 +3,7 @@ import { MapPin, Phone, Clock, ExternalLink } from 'lucide-react';
 import { useAppData } from '@/hooks/useAppData';
 
 export const Contact = () => {
-  const { business } = useAppData();
+  const { business, texts } = useAppData();
 
   if (!business) return null;
 
@@ -26,11 +26,11 @@ export const Contact = () => {
                 viewport={{ once: true }}
                 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl"
               >
-                ¿Dónde encontrarnos?
+                {texts.contact.title}
               </motion.h2>
               <div className="mt-4 h-1 w-20 bg-primary rounded-full" /> {/* Línea alineada a la izquierda */}
               <p className="mt-6 text-lg text-foreground/70">
-                Visítanos en nuestra sucursal central y vive la experiencia {business.name}.
+                {texts.contact.subtitle}
               </p>
             </div>
 

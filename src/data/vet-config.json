@@ -1,0 +1,200 @@
+{
+  "business": {
+    "name": "Huellitas Veterinaria",
+    "whatsapp_number": "59169636225",
+    "whatsapp_message": "¡Hola! Quiero agendar una cita para mi mascota.",
+    "location": "Av. Santa Cruz, Zona Norte, Cochabamba",
+    "phone": "+591 4 4777777",
+    "schedule": "Lunes a Sábado: 09:00 - 19:00",
+    "map_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.5101683415844!2d-66.1519!3d-17.3935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIzJzM2LjYiUyA2NsKwMDknMDYuOCJX!5e0!3m2!1ses!2sbo!4v1714392000000!5m2!1ses!2sbo",
+    "socials": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com",
+      "tiktok": "https://tiktok.com"
+    }
+  },
+  "seo": {
+    "title": "Huellitas Veterinaria | Cuidado para tu mascota",
+    "description": "Consultas, vacunas y peluquería para perros y gatos en Cochabamba.",
+    "og_image": "https://images.pexels.com/photos/7468978/pexels-photo-7468978.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "favicon_emoji": "🐾"
+  },
+  "theme": {
+    "mode": "light",
+    "variables": {
+      "--background": "#ffffff",
+      "--foreground": "#0f172a",
+      "--primary": "#0d9488",
+      "--primary-foreground": "#ffffff",
+      "--card": "#f8fafc",
+      "--card-foreground": "#0f172a",
+      "--border": "#e2e8f0"
+    }
+  },
+  "hero": {
+    "title": "Cuidamos a quien te acompaña",
+    "subtitle": "Consultas, vacunas y peluquería para perros y gatos, con trato cariñoso.",
+    "button_text": "Agendar cita",
+    "bg_image": "https://images.pexels.com/photos/7468978/pexels-photo-7468978.jpeg?auto=compress&cs=tinysrgb&w=2000"
+  },
+  "benefits": [
+    {
+      "icon": "Heart",
+      "title": "Trato cariñoso",
+      "description": "Manejamos a cada mascota con paciencia y sin estrés."
+    },
+    {
+      "icon": "ShieldCheck",
+      "title": "Vacunas al día",
+      "description": "Llevamos el control de vacunas y desparasitación de tu mascota."
+    },
+    {
+      "icon": "Clock",
+      "title": "Atención puntual",
+      "description": "Con cita previa evitas esperas y tu mascota está más tranquila."
+    }
+  ],
+  "gallery": [
+    "https://images.pexels.com/photos/7469231/pexels-photo-7469231.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/6131005/pexels-photo-6131005.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/19145882/pexels-photo-19145882.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/19145894/pexels-photo-19145894.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/8498543/pexels-photo-8498543.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/9986352/pexels-photo-9986352.jpeg?auto=compress&cs=tinysrgb&w=800"
+  ],
+  "staff": [
+    {
+      "name": "Dr. Andrés Q.",
+      "role": "Médico veterinario",
+      "image": "https://images.pexels.com/photos/7468978/pexels-photo-7468978.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Consulta general, vacunación y control preventivo."
+    },
+    {
+      "name": "Paola M.",
+      "role": "Peluquera canina",
+      "image": "https://images.pexels.com/photos/6131005/pexels-photo-6131005.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Baño, corte de raza y cuidado del pelaje."
+    }
+  ],
+  "services": [
+    {
+      "category": "Consultas y prevención",
+      "items": [
+        {
+          "name": "Consulta general",
+          "description": "Revisión completa y orientación.",
+          "price": "80 Bs",
+          "duration": "30 min"
+        },
+        {
+          "name": "Vacunación",
+          "description": "Aplicación y registro en el carnet.",
+          "price": "Desde 70 Bs",
+          "duration": "20 min"
+        },
+        {
+          "name": "Desparasitación",
+          "description": "Interna y externa según el peso.",
+          "price": "Desde 40 Bs",
+          "duration": "15 min"
+        }
+      ]
+    },
+    {
+      "category": "Peluquería",
+      "items": [
+        {
+          "name": "Baño y secado",
+          "description": "Con productos según el tipo de piel.",
+          "price": "Desde 60 Bs",
+          "duration": "45 min"
+        },
+        {
+          "name": "Baño y corte",
+          "description": "Corte de raza o a tu gusto.",
+          "price": "Desde 100 Bs",
+          "duration": "90 min"
+        }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Gabriela R.",
+      "rating": 5,
+      "text": "Mi perro suele ponerse nervioso y aquí lo trataron con mucha paciencia."
+    },
+    {
+      "name": "Luis F.",
+      "rating": 5,
+      "text": "Me recordaron las vacunas de mi gata y me explicaron todo con claridad."
+    },
+    {
+      "name": "Nadia C.",
+      "rating": 5,
+      "text": "La peluquería quedó impecable y Toby volvió contento."
+    }
+  ],
+  "texts": {
+    "nav": {
+      "home": "Inicio",
+      "team": "Equipo",
+      "gallery": "Galería",
+      "reviews": "Reseñas",
+      "services": "Servicios",
+      "location": "Ubicación",
+      "cta": "Agendar cita"
+    },
+    "benefits_title": "¿Por qué elegirnos?",
+    "staff": {
+      "title": "Nuestro equipo",
+      "subtitle": "Personas que quieren a los animales tanto como tú."
+    },
+    "gallery_title": "Nuestros pacientes",
+    "testimonials_title": "Lo que dicen las familias",
+    "services": {
+      "title": "Nuestros servicios",
+      "subtitle": "Salud y peluquería para perros y gatos.",
+      "button": "Agendar cita"
+    },
+    "contact": {
+      "title": "¿Dónde encontrarnos?",
+      "subtitle": "Visítanos con tu mascota."
+    },
+    "footer_description": "Salud y cuidado para perros y gatos.",
+    "hero_note": "Agenda en línea y confirma tu cita por WhatsApp.",
+    "booking": {
+      "service_question": "¿Qué necesita tu mascota?",
+      "staff_question": "¿Con quién quieres atenderte?",
+      "date_question": "¿Qué día prefieres?",
+      "time_question": "¿A qué hora los esperamos?"
+    }
+  },
+  "schedule_config": {
+    "show_staff": true,
+    "staff_label": "Profesional",
+    "closed_days": [
+      0
+    ],
+    "time_slots": {
+      "mañana": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30"
+      ],
+      "tarde": [
+        "15:00",
+        "15:30",
+        "16:00",
+        "16:30",
+        "17:00",
+        "17:30",
+        "18:00",
+        "18:30"
+      ]
+    }
+  }
+}

@@ -114,5 +114,50 @@
       "rating": 5,
       "text": "Llevé a mi hijo con la Dra. Sofía y fue una experiencia increíble. Muy paciente y profesional."
     }
-  ]
+  ],
+  "texts": {
+    "nav": {
+      "home": "Inicio",
+      "team": "Especialistas",
+      "gallery": "Clínica",
+      "reviews": "Reseñas",
+      "services": "Tratamientos",
+      "location": "Ubicación",
+      "cta": "Agendar cita"
+    },
+    "benefits_title": "¿Por qué elegirnos?",
+    "staff": {
+      "title": "Nuestros especialistas",
+      "subtitle": "Odontólogos dedicados a cuidar la salud de tu sonrisa."
+    },
+    "gallery_title": "Nuestra clínica",
+    "testimonials_title": "Lo que dicen nuestros pacientes",
+    "services": {
+      "title": "Nuestros tratamientos",
+      "subtitle": "Odontología general y estética dental con tecnología moderna.",
+      "button": "Agendar cita"
+    },
+    "contact": {
+      "title": "¿Dónde encontrarnos?",
+      "subtitle": "Visítanos en nuestra clínica."
+    },
+    "footer_description": "Cuidamos la salud y la estética de tu sonrisa.",
+    "hero_note": "Agenda en línea y confirma tu cita por WhatsApp.",
+    "booking": {
+      "service_question": "¿Qué tratamiento necesitas?",
+      "staff_question": "¿Con qué especialista quieres atenderte?",
+      "date_question": "¿Qué día prefieres?",
+      "time_question": "¿A qué hora te esperamos?"
+    }
+  },
+  "schedule_config": {
+    "show_staff": true,
+    "staff_label": "Profesional",
+    "closed_days": [0, 6],
+    "time_slots": {
+      "mañana": ["08:30", "09:00", "09:30", "10:00", "10:30", "11:00", "11:30"],
+      "tarde": ["14:00", "14:30", "15:00", "15:30", "16:00", "16:30", "17:00"],
+      "noche": ["18:00", "18:30", "19:00"]
+    }
+  }
 }

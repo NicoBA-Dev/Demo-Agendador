@@ -155,7 +155,52 @@
     {
       "name": "Andrés P.",
       "rating": 5,
-      "text": "El mejor lugar para piercings en Cocha. Kevin te explica todo el proceso de curación súper bien."
+      "text": "El mejor lugar para piercings en Cochabamba. Kevin explica muy bien todo el proceso de cicatrización."
     }
-  ]
+  ],
+  "texts": {
+    "nav": {
+      "home": "Inicio",
+      "team": "Artistas",
+      "gallery": "Portafolio",
+      "reviews": "Reseñas",
+      "services": "Servicios",
+      "location": "Ubicación",
+      "cta": "Reservar sesión"
+    },
+    "benefits_title": "¿Por qué elegirnos?",
+    "staff": {
+      "title": "Nuestros artistas",
+      "subtitle": "Cada artista tiene su estilo: elige el que va contigo."
+    },
+    "gallery_title": "Nuestros trabajos",
+    "testimonials_title": "Lo que dicen nuestros clientes",
+    "services": {
+      "title": "Servicios y precios",
+      "subtitle": "Tatuajes, piercings y cover-ups con material esterilizado.",
+      "button": "Reservar sesión"
+    },
+    "contact": {
+      "title": "¿Dónde encontrarnos?",
+      "subtitle": "Visítanos en nuestro estudio."
+    },
+    "footer_description": "Tatuajes y piercings con diseño de autor y máxima higiene.",
+    "hero_note": "Reserva en línea y confirma tu sesión por WhatsApp.",
+    "booking": {
+      "service_question": "¿Qué servicio quieres?",
+      "staff_question": "¿Con qué artista quieres atenderte?",
+      "date_question": "¿Qué día prefieres?",
+      "time_question": "¿A qué hora te esperamos?"
+    }
+  },
+  "schedule_config": {
+    "show_staff": true,
+    "staff_label": "Profesional",
+    "closed_days": [0],
+    "time_slots": {
+      "mañana": ["11:00", "11:30"],
+      "tarde": ["14:00", "14:30", "15:00", "15:30", "16:00", "16:30", "17:00"],
+      "noche": ["18:00", "18:30", "19:00"]
+    }
+  }
 }

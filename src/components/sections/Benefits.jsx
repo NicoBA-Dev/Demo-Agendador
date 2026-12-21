@@ -1,11 +1,11 @@
 import { motion } from 'framer-motion';
-import { Award, ShieldCheck, Clock, Sparkles } from 'lucide-react';
+import { Award, ShieldCheck, Clock, Sparkles, Activity, HeartPulse, Heart, Flower2, Palette } from 'lucide-react';
 import { useAppData } from '@/hooks/useAppData';
 
-const iconMap = { Award, ShieldCheck, Clock, Sparkles };
+const iconMap = { Award, ShieldCheck, Clock, Sparkles, Activity, HeartPulse, Heart, Flower2, Palette };
 
 export const Benefits = () => {
-  const { benefits, business } = useAppData();
+  const { benefits, texts } = useAppData();
 
   if (!benefits || benefits.length === 0) return null;
 
@@ -21,7 +21,7 @@ export const Benefits = () => {
             viewport={{ once: true }}
             className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl"
           >
-            ¿Por qué elegir {business?.name}?
+            {texts.benefits_title}
           </motion.h2>
           <div className="mt-4 mx-auto h-1 w-20 bg-primary rounded-full" />
         </div>

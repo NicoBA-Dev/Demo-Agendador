@@ -1,11 +1,14 @@
 import { motion } from 'framer-motion';
+import { useAppData } from '@/hooks/useAppData';
 
 export const ServiceStep = ({ categories, onSelect }) => {
+  const { texts } = useAppData();
+
   if (!categories || !Array.isArray(categories)) return null;
 
   return (
     <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }}>
-      <h3 className="mb-6 text-lg font-bold">¿Qué servicio necesitas?</h3>
+      <h3 className="mb-6 text-lg font-bold">{texts.booking.service_question}</h3>
       <div className="space-y-3 max-h-[400px] overflow-y-auto pr-2 custom-scrollbar">
         {categories.map((cat) => (
           <div key={cat.category} className="space-y-2">

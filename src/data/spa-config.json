@@ -114,5 +114,50 @@
       "rating": 5,
       "text": "El mejor regalo que me he dado en meses. Te atienden de lujo desde que entras por la puerta."
     }
-  ]
+  ],
+  "texts": {
+    "nav": {
+      "home": "Inicio",
+      "team": "Terapeutas",
+      "gallery": "Galería",
+      "reviews": "Reseñas",
+      "services": "Tratamientos",
+      "location": "Ubicación",
+      "cta": "Reservar sesión"
+    },
+    "benefits_title": "¿Por qué elegirnos?",
+    "staff": {
+      "title": "Nuestras terapeutas",
+      "subtitle": "Especialistas dedicadas a tu descanso y bienestar."
+    },
+    "gallery_title": "Nuestros espacios",
+    "testimonials_title": "Lo que dicen nuestros clientes",
+    "services": {
+      "title": "Nuestros tratamientos",
+      "subtitle": "Masajes y cuidado facial para renovar tu energía.",
+      "button": "Reservar sesión"
+    },
+    "contact": {
+      "title": "¿Dónde encontrarnos?",
+      "subtitle": "Visítanos y regálate un momento de calma."
+    },
+    "footer_description": "Masajes y tratamientos para desconectar del estrés.",
+    "hero_note": "Reserva en línea y confirma tu sesión por WhatsApp.",
+    "booking": {
+      "service_question": "¿Qué tratamiento quieres?",
+      "staff_question": "¿Con quién quieres atenderte?",
+      "date_question": "¿Qué día prefieres?",
+      "time_question": "¿A qué hora te esperamos?"
+    }
+  },
+  "schedule_config": {
+    "show_staff": true,
+    "staff_label": "Profesional",
+    "closed_days": [1],
+    "time_slots": {
+      "mañana": ["10:00", "10:30", "11:00", "11:30"],
+      "tarde": ["14:00", "14:30", "15:00", "15:30", "16:00", "16:30", "17:00"],
+      "noche": ["18:00", "18:30", "19:00", "19:30", "20:00"]
+    }
+  }
 }

@@ -1,14 +1,17 @@
 // src/components/booking/StaffStep.jsx
 import { motion } from 'framer-motion';
+import { useAppData } from '@/hooks/useAppData';
 
 export const StaffStep = ({ staff, onSelect }) => {
+  const { texts } = useAppData();
+
   return (
     <motion.div
       initial={{ opacity: 0, x: 20 }}
       animate={{ opacity: 1, x: 0 }}
       className="space-y-6"
     >
-      <h3 className="text-lg font-bold">¿Con quién quieres tu turno?</h3>
+      <h3 className="text-lg font-bold">{texts.booking.staff_question}</h3>
 
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         {/* Opción Comodín: Sin Preferencia */}

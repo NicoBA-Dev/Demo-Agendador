@@ -1,0 +1,198 @@
+{
+  "business": {
+    "name": "Espacio Mente Consultorio",
+    "whatsapp_number": "59169636225",
+    "whatsapp_message": "¡Hola! Quisiera agendar una sesión.",
+    "location": "Calle Lanza, Zona Central, Cochabamba",
+    "phone": "+591 4 4888888",
+    "schedule": "Lunes a Viernes: 09:00 - 20:00",
+    "map_url": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.5101683415844!2d-66.1519!3d-17.3935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIzJzM2LjYiUyA2NsKwMDknMDYuOCJX!5e0!3m2!1ses!2sbo!4v1714392000000!5m2!1ses!2sbo",
+    "socials": {
+      "instagram": "https://instagram.com",
+      "facebook": "https://facebook.com",
+      "tiktok": "https://tiktok.com"
+    }
+  },
+  "seo": {
+    "title": "Espacio Mente | Consultorio psicológico",
+    "description": "Terapia individual, de pareja y familiar en Cochabamba.",
+    "og_image": "https://images.pexels.com/photos/6255808/pexels-photo-6255808.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "favicon_emoji": "🧠"
+  },
+  "theme": {
+    "mode": "light",
+    "variables": {
+      "--background": "#ffffff",
+      "--foreground": "#0f172a",
+      "--primary": "#6366f1",
+      "--primary-foreground": "#ffffff",
+      "--card": "#f8fafc",
+      "--card-foreground": "#0f172a",
+      "--border": "#e2e8f0"
+    }
+  },
+  "hero": {
+    "title": "Un espacio para escucharte",
+    "subtitle": "Terapia individual, de pareja y familiar en un entorno confidencial.",
+    "button_text": "Agendar sesión",
+    "bg_image": "https://images.pexels.com/photos/6255808/pexels-photo-6255808.jpeg?auto=compress&cs=tinysrgb&w=2000"
+  },
+  "benefits": [
+    {
+      "icon": "ShieldCheck",
+      "title": "Confidencialidad",
+      "description": "Todo lo que conversamos queda en el consultorio."
+    },
+    {
+      "icon": "Heart",
+      "title": "Sin juicios",
+      "description": "Te acompañamos a tu ritmo y con respeto."
+    },
+    {
+      "icon": "Clock",
+      "title": "Puntualidad",
+      "description": "Cada sesión empieza y termina a la hora acordada."
+    }
+  ],
+  "gallery": [
+    "https://images.pexels.com/photos/7176298/pexels-photo-7176298.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/9064679/pexels-photo-9064679.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/5699456/pexels-photo-5699456.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/8117425/pexels-photo-8117425.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/36729385/pexels-photo-36729385.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "https://images.pexels.com/photos/7176302/pexels-photo-7176302.jpeg?auto=compress&cs=tinysrgb&w=800"
+  ],
+  "staff": [
+    {
+      "name": "Lic. Mariela S.",
+      "role": "Psicóloga clínica",
+      "image": "https://images.pexels.com/photos/8117425/pexels-photo-8117425.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Ansiedad, estrés y acompañamiento en procesos de duelo."
+    },
+    {
+      "name": "Lic. Rodrigo V.",
+      "role": "Terapeuta familiar",
+      "image": "https://images.pexels.com/photos/32115957/pexels-photo-32115957.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "description": "Terapia de pareja y orientación a familias."
+    }
+  ],
+  "services": [
+    {
+      "category": "Terapia",
+      "items": [
+        {
+          "name": "Sesión individual",
+          "description": "Para adultos y adolescentes.",
+          "price": "150 Bs",
+          "duration": "50 min"
+        },
+        {
+          "name": "Terapia de pareja",
+          "description": "Comunicación y resolución de conflictos.",
+          "price": "220 Bs",
+          "duration": "70 min"
+        },
+        {
+          "name": "Terapia familiar",
+          "description": "Sesión con los integrantes que participen.",
+          "price": "250 Bs",
+          "duration": "80 min"
+        }
+      ]
+    },
+    {
+      "category": "Orientación",
+      "items": [
+        {
+          "name": "Primera consulta",
+          "description": "Conocemos tu motivo y definimos un plan.",
+          "price": "100 Bs",
+          "duration": "40 min"
+        },
+        {
+          "name": "Orientación vocacional",
+          "description": "Para elegir carrera con más claridad.",
+          "price": "180 Bs",
+          "duration": "60 min"
+        }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "M. A.",
+      "rating": 5,
+      "text": "Desde la primera sesión me sentí escuchada y sin juicios."
+    },
+    {
+      "name": "J. P.",
+      "rating": 5,
+      "text": "Las sesiones de pareja nos ayudaron a conversar mejor."
+    },
+    {
+      "name": "C. L.",
+      "rating": 5,
+      "text": "Me dieron herramientas concretas para manejar la ansiedad."
+    }
+  ],
+  "texts": {
+    "nav": {
+      "home": "Inicio",
+      "team": "Profesionales",
+      "gallery": "Consultorio",
+      "reviews": "Reseñas",
+      "services": "Servicios",
+      "location": "Ubicación",
+      "cta": "Agendar sesión"
+    },
+    "benefits_title": "¿Por qué elegirnos?",
+    "staff": {
+      "title": "Nuestros profesionales",
+      "subtitle": "Elige con quién te sientas más cómodo."
+    },
+    "gallery_title": "Nuestro consultorio",
+    "testimonials_title": "Lo que dicen nuestros pacientes",
+    "services": {
+      "title": "Nuestros servicios",
+      "subtitle": "Atención presencial y confidencial.",
+      "button": "Agendar sesión"
+    },
+    "contact": {
+      "title": "¿Dónde encontrarnos?",
+      "subtitle": "Visítanos en un ambiente tranquilo."
+    },
+    "footer_description": "Acompañamiento psicológico confidencial.",
+    "hero_note": "Agenda en línea y confirma tu sesión por WhatsApp.",
+    "booking": {
+      "service_question": "¿Qué tipo de sesión necesitas?",
+      "staff_question": "¿Con quién quieres atenderte?",
+      "date_question": "¿Qué día prefieres?",
+      "time_question": "¿A qué hora te esperamos?"
+    }
+  },
+  "schedule_config": {
+    "show_staff": true,
+    "staff_label": "Profesional",
+    "closed_days": [
+      0,
+      6
+    ],
+    "time_slots": {
+      "mañana": [
+        "09:00",
+        "09:30",
+        "10:00",
+        "10:30",
+        "11:00",
+        "11:30"
+      ],
+      "tarde": [
+        "15:00",
+        "16:00",
+        "17:00",
+        "18:00",
+        "19:00"
+      ]
+    }
+  }
+}

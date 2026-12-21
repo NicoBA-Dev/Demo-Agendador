@@ -1,7 +1,7 @@
 import { useAppData } from '@/hooks/useAppData';
 
 export const Footer = () => {
-  const { business } = useAppData();
+  const { business, texts } = useAppData();
 
   if (!business) return null;
 
@@ -18,7 +18,7 @@ export const Footer = () => {
               {business.name}
             </span>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-foreground/70">
-              Transformando tu imagen con los mejores profesionales y atención de primera calidad.
+              {texts.footer_description}
             </p>
           </div>
           

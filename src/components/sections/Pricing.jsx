@@ -6,7 +6,7 @@ import { Link } from 'react-router-dom';
 import { Calendar } from 'lucide-react';
 
 export const Pricing = () => {
-  const { services, business } = useAppData();
+  const { services, business, texts } = useAppData();
   const [openCategory, setOpenCategory] = useState(0);
 
   if (!services || services.length === 0 || !business) return null;
@@ -25,7 +25,7 @@ export const Pricing = () => {
             viewport={{ once: true }}
             className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl"
           >
-            Nuestros Servicios
+            {texts.services.title}
           </motion.h2>
           <div className="mt-4 mx-auto h-1 w-20 bg-primary rounded-full" />
           <motion.p
@@ -35,7 +35,7 @@ export const Pricing = () => {
             transition={{ delay: 0.1 }}
             className="mt-4 text-lg text-foreground/70"
           >
-            Calidad premium y atención al detalle en cada servicio.
+            {texts.services.subtitle}
           </motion.p>
         </div>
 
@@ -115,7 +115,7 @@ export const Pricing = () => {
             className="group relative inline-flex h-14 items-center justify-center overflow-hidden rounded-full bg-transparent border-2 border-primary px-8 text-base font-semibold text-primary transition-all hover:bg-primary hover:text-primary-foreground shadow-sm"
           >
             <Calendar className="mr-2 h-5 w-5" />
-            Reservar Turno Ahora
+            {texts.services.button}
           </Link>
         </motion.div>
 

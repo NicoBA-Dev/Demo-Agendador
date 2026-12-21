@@ -1,8 +1,10 @@
 import React, { useState } from 'react';
+import { useAppData } from '@/hooks/useAppData';
 import { motion } from 'framer-motion';
 import { MessageCircle, Calendar, Clock, Info } from 'lucide-react';
 
 export const SummaryStep = ({ selection, onConfirm }) => {
+  const { schedule_config } = useAppData();
   const [formData, setFormData] = useState({ name: '', phone: '', note: '' });
 
   // Validación: Solo números para el campo de teléfono
@@ -39,7 +41,8 @@ export const SummaryStep = ({ selection, onConfirm }) => {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-border/50">
+        <div className={`grid grid-cols-1 ${schedule_config.show_staff ? 'md:grid-cols-2' : ''} divide-y md:divide-y-0 md:divide-x divide-border/50`}>
+          {schedule_config.show_staff && (
           <div className="flex items-center gap-4 p-6">
             <img
               src={selection.staff?.image}
@@ -47,11 +50,12 @@ export const SummaryStep = ({ selection, onConfirm }) => {
               className="h-14 w-14 rounded-2xl object-cover ring-2 ring-primary/20"
             />
             <div>
-              <p className="text-[9px] font-black uppercase tracking-widest text-foreground/30">Profesional</p>
+              <p className="text-[9px] font-black uppercase tracking-widest text-foreground/30">{schedule_config.staff_label}</p>
               <p className="font-bold text-foreground">{selection.staff?.name}</p>
               <p className="text-[10px] font-medium text-primary uppercase">{selection.staff?.role}</p>
             </div>
           </div>
+          )}
 
           <div className="flex items-center gap-4 p-6">
             <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-background/50 text-primary">

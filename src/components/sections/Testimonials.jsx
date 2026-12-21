@@ -3,7 +3,7 @@ import { Star, Quote } from 'lucide-react';
 import { useAppData } from '@/hooks/useAppData';
 
 export const Testimonials = () => {
-  const { testimonials } = useAppData();
+  const { testimonials, texts } = useAppData();
 
   if (!testimonials || testimonials.length === 0) return null;
 
@@ -18,7 +18,7 @@ export const Testimonials = () => {
             viewport={{ once: true }}
             className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl"
           >
-            Lo que dicen nuestros clientes
+            {texts.testimonials_title}
           </motion.h2>
           <div className="mt-4 mx-auto h-1 w-20 bg-primary rounded-full" />
         </div>

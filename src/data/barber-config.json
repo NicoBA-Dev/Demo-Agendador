@@ -51,7 +51,7 @@
     {
       "icon": "Clock",
       "title": "Atención Puntual",
-      "description": "Respetamos tu tiempo al máximo. Sin largas esperas en nuestro salón."
+      "description": "Respetamos tu tiempo al máximo. Sin largas esperas en la barbería."
     }
   ],
   "gallery": [
@@ -123,7 +123,7 @@
         },
         {
           "name": "Afeitado Tradicional",
-          "description": "Navaja libre con toallas calientes y espuma clásica anti-irritación.",
+          "description": "Afeitado a navaja con toallas calientes y espuma que evita la irritación.",
           "price": "50 Bs",
           "duration": "30 min"
         },
@@ -158,7 +158,7 @@
         },
         {
           "name": "Masaje Capilar",
-          "description": "Realizado durante el lavado para estimular y relajar al máximo.",
+          "description": "Se hace durante el lavado para relajarte y estimular el cuero cabelludo.",
           "price": "30 Bs",
           "duration": "15 min"
         },
@@ -204,5 +204,50 @@
       "rating": 5,
       "text": "Atención súper puntual. Fui por un corte y limpieza facial con Ana, salí renovado. Ya agendé mi próxima cita."
     }
-  ]
+  ],
+  "texts": {
+    "nav": {
+      "home": "Inicio",
+      "team": "Equipo",
+      "gallery": "Galería",
+      "reviews": "Reseñas",
+      "services": "Servicios",
+      "location": "Ubicación",
+      "cta": "Reservar turno"
+    },
+    "benefits_title": "¿Por qué elegirnos?",
+    "staff": {
+      "title": "Nuestros barberos",
+      "subtitle": "Profesionales apasionados por su oficio, listos para atenderte."
+    },
+    "gallery_title": "Nuestros cortes",
+    "testimonials_title": "Lo que dicen nuestros clientes",
+    "services": {
+      "title": "Nuestros servicios",
+      "subtitle": "Cortes, barba y cuidado facial con atención al detalle.",
+      "button": "Reservar turno"
+    },
+    "contact": {
+      "title": "¿Dónde encontrarnos?",
+      "subtitle": "Visítanos en nuestra barbería."
+    },
+    "footer_description": "Cortes, barba y cuidado facial con barberos de experiencia.",
+    "hero_note": "Reserva en línea y confirma tu turno por WhatsApp.",
+    "booking": {
+      "service_question": "¿Qué servicio necesitas?",
+      "staff_question": "¿Con quién quieres atenderte?",
+      "date_question": "¿Qué día prefieres?",
+      "time_question": "¿A qué hora te esperamos?"
+    }
+  },
+  "schedule_config": {
+    "show_staff": true,
+    "staff_label": "Profesional",
+    "closed_days": [0],
+    "time_slots": {
+      "mañana": ["09:00", "09:30", "10:00", "10:30", "11:00", "11:30"],
+      "tarde": ["14:00", "14:30", "15:00", "15:30", "16:00", "16:30", "17:00"],
+      "noche": ["18:00", "18:30", "19:00", "19:30"]
+    }
+  }
 }
